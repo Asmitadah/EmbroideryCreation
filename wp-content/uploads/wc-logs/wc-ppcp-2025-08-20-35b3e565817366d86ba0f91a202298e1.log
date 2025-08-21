@@ -1,0 +1,612 @@
+2025-08-20T15:19:13+00:00 INFO PayPal order created via PaymentPlugins\WooCommerce\PPCP\Rest\Routes\CartOrder::handle_post_request. Args: Array
+(
+    [id] => 74W291947J7878730
+    [intent] => CAPTURE
+    [status] => PAYER_ACTION_REQUIRED
+    [payment_source] => Array
+        (
+            [paypal] => Array
+                (
+                    [email_address] => kristi.buyer@test.com
+                    [name] => PaymentPlugins\PayPalSDK\Name Object
+                        (
+                            [_values:protected] => Array
+                                (
+                                    [given_name] => John
+                                    [surname] => Doe
+                                )
+
+                            [mappings:protected] => Array
+                                (
+                                )
+
+                            [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                            [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                            [environment:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                        )
+
+                    [address] => PaymentPlugins\PayPalSDK\Address Object
+                        (
+                            [_values:protected] => Array
+                                (
+                                    [address_line_1] => 21
+                                    [admin_area_2] => kathmandu
+                                    [admin_area_1] => BAG
+                                    [postal_code] => 2134
+                                    [country_code] => NP
+                                )
+
+                            [mappings:protected] => Array
+                                (
+                                )
+
+                            [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                            [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                            [environment:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                        )
+
+                )
+
+        )
+
+    [purchase_units] => Array
+        (
+            [0] => Array
+                (
+                    [reference_id] => default
+                    [amount] => Array
+                        (
+                            [currency_code] => USD
+                            [value] => 1808.00
+                            [breakdown] => Array
+                                (
+                                    [item_total] => stdClass Object
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 1600.00
+                                        )
+
+                                    [shipping] => PaymentPlugins\PayPalSDK\Shipping Object
+                                        (
+                                            [_values:protected] => Array
+                                                (
+                                                    [currency_code] => USD
+                                                    [value] => 0.00
+                                                )
+
+                                            [mappings:protected] => Array
+                                                (
+                                                )
+
+                                            [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                            [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                            [environment:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                        )
+
+                                    [handling] => stdClass Object
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                    [tax_total] => stdClass Object
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 208.00
+                                        )
+
+                                )
+
+                        )
+
+                    [payee] => Array
+                        (
+                            [email_address] => asmita.merchant@test.com
+                            [merchant_id] => 5CE5EDJZV6GC6
+                            [display_data] => Array
+                                (
+                                    [brand_name] => EmbroideryCreation
+                                )
+
+                        )
+
+                    [items] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [name] => Designer Bedsheet – Red Roses
+                                    [unit_amount] => stdClass Object
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 800.00
+                                        )
+
+                                    [quantity] => 2
+                                    [description] => Product ID: 1132
+                                    [sku] => 1132
+                                )
+
+                        )
+
+                    [shipping] => Array
+                        (
+                            [name] => Array
+                                (
+                                    [full_name] => smriti khadgi
+                                )
+
+                            [address] => Array
+                                (
+                                    [address_line_1] => 21
+                                    [admin_area_2] => kathmandu
+                                    [admin_area_1] => BAG
+                                    [postal_code] => 2134
+                                    [country_code] => NP
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [payer] => Array
+        (
+            [name] => Array
+                (
+                    [given_name] => John
+                    [surname] => Doe
+                )
+
+            [email_address] => kristi.buyer@test.com
+            [address] => Array
+                (
+                    [address_line_1] => 21
+                    [admin_area_2] => kathmandu
+                    [admin_area_1] => BAG
+                    [postal_code] => 2134
+                    [country_code] => NP
+                )
+
+        )
+
+    [links] => Array
+        (
+            [0] => Array
+                (
+                    [href] => https://api.sandbox.paypal.com/v2/checkout/orders/74W291947J7878730
+                    [rel] => self
+                    [method] => GET
+                )
+
+            [1] => Array
+                (
+                    [href] => https://www.sandbox.paypal.com/checkoutnow?token=74W291947J7878730
+                    [rel] => payer-action
+                    [method] => GET
+                )
+
+        )
+
+)
+
+2025-08-20T15:19:37+00:00 INFO Shipping updated for PayPal order 74W291947J7878730. Patches: Array
+(
+    [0] => Array
+        (
+            [op] => replace
+            [path] => /purchase_units/@reference_id=='default'
+            [value] => Array
+                (
+                    [amount] => Array
+                        (
+                            [value] => 1808.00
+                            [currency_code] => USD
+                            [breakdown] => Array
+                                (
+                                    [item_total] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 1600.00
+                                        )
+
+                                    [shipping] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                    [tax_total] => Array
+                                        (
+                                            [value] => 208.00
+                                            [currency_code] => USD
+                                        )
+
+                                    [discount] => Array
+                                        (
+                                            [value] => 0.00
+                                            [currency_code] => USD
+                                        )
+
+                                    [handling] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                )
+
+                        )
+
+                    [items] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [name] => Designer Bedsheet – Red Roses
+                                    [quantity] => 2
+                                    [unit_amount] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 800.00
+                                        )
+
+                                    [sku] => 1132
+                                    [description] => Product ID: 1132
+                                )
+
+                        )
+
+                    [shipping] => Array
+                        (
+                            [options] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [id] => 0:free_shipping:1
+                                            [label] => Free shipping
+                                            [type] => SHIPPING
+                                            [selected] => 1
+                                            [amount] => Array
+                                                (
+                                                    [value] => 0.00
+                                                    [currency_code] => USD
+                                                )
+
+                                        )
+
+                                )
+
+                        )
+
+                    [reference_id] => default
+                    [payee] => Array
+                        (
+                            [email_address] => asmita.merchant@test.com
+                            [merchant_id] => 5CE5EDJZV6GC6
+                            [display_data] => Array
+                                (
+                                    [brand_name] => EmbroideryCreation
+                                )
+
+                        )
+
+                )
+
+        )
+
+)
+
+2025-08-20T15:19:58+00:00 INFO Capturing payment for PayPal order 74W291947J7878730 via PaymentPlugins\WooCommerce\PPCP\PaymentHandler::process_payment. Order ID: 1186
+2025-08-20T15:53:40+00:00 INFO Creating PayPal order via PaymentPlugins\WooCommerce\PPCP\PaymentHandler::process_payment. Order ID: 1187. Args: Array
+(
+    [intent] => CAPTURE
+    [payer] => Array
+        (
+            [name] => Array
+                (
+                    [given_name] => sneha
+                    [surname] => tandukar
+                )
+
+            [address] => Array
+                (
+                    [address_line_1] => 21
+                    [address_line_2] => 
+                    [admin_area_1] => BAG
+                    [admin_area_2] => kathmandu
+                    [postal_code] => 2134
+                    [country_code] => NP
+                )
+
+            [email_address] => kristi.buyer@test.com
+        )
+
+    [purchase_units] => Array
+        (
+            [0] => Array
+                (
+                    [amount] => Array
+                        (
+                            [value] => 1469.00
+                            [currency_code] => USD
+                            [breakdown] => Array
+                                (
+                                    [item_total] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 1300.00
+                                        )
+
+                                    [shipping] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                    [tax_total] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 169.00
+                                        )
+
+                                    [discount] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                    [handling] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                )
+
+                        )
+
+                    [invoice_id] => 1187
+                    [custom_id] => 1187
+                    [items] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [name] => Luxury Cotton Pillow Covers – Soft, Stylish & Dreamy Comfort
+                                    [quantity] => 1
+                                    [sku] => 63
+                                    [description] => Product ID: 63
+                                    [unit_amount] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 1300.00
+                                        )
+
+                                )
+
+                        )
+
+                    [description] => Order 1187 from EmbroideryCreation
+                    [shipping] => Array
+                        (
+                            [name] => Array
+                                (
+                                    [full_name] => sneha tandukar
+                                )
+
+                            [address] => Array
+                                (
+                                    [address_line_1] => 21
+                                    [address_line_2] => 
+                                    [admin_area_1] => BAG
+                                    [admin_area_2] => kathmandu
+                                    [postal_code] => 2134
+                                    [country_code] => NP
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [application_context] => Array
+        (
+            [shipping_preference] => SET_PROVIDED_ADDRESS
+            [return_url] => http://localhost:8081/EmbroideryCreation/wordpress/wc-api/ppcp_order_return/?order_id=1187&order_key=wc_order_uPvRHtytQfVyC&payment_method=ppcp
+            [cancel_url] => http://localhost:8081/EmbroideryCreation/wordpress/checkout-2/?ppcp_action=canceled&order_id=1187
+            [brand_name] => EmbroideryCreation
+            [locale] => en-US
+            [user_action] => PAY_NOW
+        )
+
+    [payment_source] => Array
+        (
+            [paypal] => Array
+                (
+                    [attributes] => stdClass Object
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+2025-08-20T15:54:10+00:00 INFO Capturing payment for PayPal order 5GU03817HM8760430 via PaymentPlugins\WooCommerce\PPCP\PaymentHandler::process_payment. Order ID: 1187
+2025-08-20T15:54:11+00:00 ERROR API error: Array
+(
+    [url] => https://api-m.sandbox.paypal.com/v2/checkout/orders/5GU03817HM8760430/capture
+    [method] => POST
+    [http_status] => 422
+    [request] => Array
+(
+)
+
+    [error] => Array
+        (
+            [name] => UNPROCESSABLE_ENTITY
+            [details] => Array
+                (
+                    [0] => Array
+                        (
+                            [issue] => SHIPPING_ADDRESS_INVALID
+                            [description] => Provided shipping address is invalid.
+                        )
+
+                )
+
+            [message] => The requested action could not be performed, semantically incorrect, or failed business validation.
+            [debug_id] => f805109bad714
+            [links] => Array
+                (
+                    [0] => Array
+                        (
+                            [href] => https://developer.paypal.com/api/rest/reference/orders/v2/errors/#SHIPPING_ADDRESS_INVALID
+                            [rel] => information_link
+                            [method] => GET
+                        )
+
+                )
+
+        )
+
+)
+
+2025-08-20T15:54:43+00:00 INFO Creating PayPal order via PaymentPlugins\WooCommerce\PPCP\PaymentHandler::process_payment. Order ID: 1187. Args: Array
+(
+    [intent] => CAPTURE
+    [payer] => Array
+        (
+            [name] => Array
+                (
+                    [given_name] => sneha
+                    [surname] => tandukar
+                )
+
+            [address] => Array
+                (
+                    [address_line_1] => 21
+                    [address_line_2] => 
+                    [admin_area_1] => BAG
+                    [admin_area_2] => kathmandu
+                    [postal_code] => 2134
+                    [country_code] => NP
+                )
+
+            [email_address] => kristi.buyer@test.com
+        )
+
+    [purchase_units] => Array
+        (
+            [0] => Array
+                (
+                    [amount] => Array
+                        (
+                            [value] => 1469.00
+                            [currency_code] => USD
+                            [breakdown] => Array
+                                (
+                                    [item_total] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 1300.00
+                                        )
+
+                                    [shipping] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                    [tax_total] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 169.00
+                                        )
+
+                                    [discount] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                    [handling] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                )
+
+                        )
+
+                    [invoice_id] => 1187
+                    [custom_id] => 1187
+                    [items] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [name] => Luxury Cotton Pillow Covers – Soft, Stylish & Dreamy Comfort
+                                    [quantity] => 1
+                                    [sku] => 63
+                                    [description] => Product ID: 63
+                                    [unit_amount] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 1300.00
+                                        )
+
+                                )
+
+                        )
+
+                    [description] => Order 1187 from EmbroideryCreation
+                    [shipping] => Array
+                        (
+                            [name] => Array
+                                (
+                                    [full_name] => sneha tandukar
+                                )
+
+                            [address] => Array
+                                (
+                                    [address_line_1] => 21
+                                    [address_line_2] => 
+                                    [admin_area_1] => BAG
+                                    [admin_area_2] => kathmandu
+                                    [postal_code] => 2134
+                                    [country_code] => NP
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [application_context] => Array
+        (
+            [shipping_preference] => SET_PROVIDED_ADDRESS
+            [return_url] => http://localhost:8081/EmbroideryCreation/wordpress/wc-api/ppcp_order_return/?order_id=1187&order_key=wc_order_uPvRHtytQfVyC&payment_method=ppcp
+            [cancel_url] => http://localhost:8081/EmbroideryCreation/wordpress/checkout-2/?ppcp_action=canceled&order_id=1187
+            [brand_name] => EmbroideryCreation
+            [locale] => en-US
+            [user_action] => PAY_NOW
+        )
+
+    [payment_source] => Array
+        (
+            [paypal] => Array
+                (
+                    [attributes] => stdClass Object
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+2025-08-20T15:54:57+00:00 INFO Capturing payment for PayPal order 0P265685EV019354V via PaymentPlugins\WooCommerce\PPCP\PaymentHandler::process_payment. Order ID: 1187

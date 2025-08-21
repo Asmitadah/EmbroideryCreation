@@ -1,0 +1,335 @@
+2025-08-19T06:08:55+00:00 ERROR API error: Array
+(
+    [url] => https://api-m.paypal.com/v1/oauth2/token
+    [method] => POST
+    [http_status] => 401
+    [request] => Array
+(
+    [grant_type] => client_credentials
+)
+
+    [error] => Array
+        (
+            [error] => invalid_client
+            [error_description] => Client Authentication failed
+        )
+
+)
+
+2025-08-19T06:20:26+00:00 ERROR API error: Array
+(
+    [url] => https://api-m.paypal.com/v1/oauth2/token
+    [method] => POST
+    [http_status] => 401
+    [request] => Array
+(
+    [grant_type] => client_credentials
+)
+
+    [error] => Array
+        (
+            [error] => invalid_client
+            [error_description] => Client Authentication failed
+        )
+
+)
+
+2025-08-19T06:23:06+00:00 INFO PayPal order created via PaymentPlugins\WooCommerce\PPCP\Rest\Routes\CartOrder::handle_post_request. Args: Array
+(
+    [id] => 3BG39164HB1476037
+    [intent] => CAPTURE
+    [status] => PAYER_ACTION_REQUIRED
+    [payment_source] => Array
+        (
+            [paypal] => Array
+                (
+                    [email_address] => kristi.buyer@test.com
+                    [name] => PaymentPlugins\PayPalSDK\Name Object
+                        (
+                            [_values:protected] => Array
+                                (
+                                    [given_name] => smriti
+                                    [surname] => khadgi
+                                )
+
+                            [mappings:protected] => Array
+                                (
+                                )
+
+                            [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                            [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                            [environment:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                        )
+
+                    [address] => PaymentPlugins\PayPalSDK\Address Object
+                        (
+                            [_values:protected] => Array
+                                (
+                                    [address_line_1] => 21
+                                    [admin_area_2] => kathmandu
+                                    [admin_area_1] => BAG
+                                    [postal_code] => 2134
+                                    [country_code] => NP
+                                )
+
+                            [mappings:protected] => Array
+                                (
+                                )
+
+                            [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                            [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                            [environment:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                        )
+
+                )
+
+        )
+
+    [purchase_units] => Array
+        (
+            [0] => Array
+                (
+                    [reference_id] => default
+                    [amount] => Array
+                        (
+                            [currency_code] => USD
+                            [value] => 2712.00
+                            [breakdown] => Array
+                                (
+                                    [item_total] => stdClass Object
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 2400.00
+                                        )
+
+                                    [shipping] => PaymentPlugins\PayPalSDK\Shipping Object
+                                        (
+                                            [_values:protected] => Array
+                                                (
+                                                    [currency_code] => USD
+                                                    [value] => 0.00
+                                                )
+
+                                            [mappings:protected] => Array
+                                                (
+                                                )
+
+                                            [index:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                            [patchRequest:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                            [environment:PaymentPlugins\PayPalSDK\AbstractObject:private] => 
+                                        )
+
+                                    [handling] => stdClass Object
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                    [tax_total] => stdClass Object
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 312.00
+                                        )
+
+                                )
+
+                        )
+
+                    [payee] => Array
+                        (
+                            [email_address] => asmita.merchant@test.com
+                            [merchant_id] => 5CE5EDJZV6GC6
+                            [display_data] => Array
+                                (
+                                    [brand_name] => EmbroideryCreation
+                                )
+
+                        )
+
+                    [items] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [name] => Premium Mattress – Ultimate Sleep Experience
+                                    [unit_amount] => stdClass Object
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 1200.00
+                                        )
+
+                                    [quantity] => 2
+                                    [description] => Product ID: 72
+                                    [sku] => 72
+                                )
+
+                        )
+
+                    [shipping] => Array
+                        (
+                            [name] => Array
+                                (
+                                    [full_name] => smriti khadgi
+                                )
+
+                            [address] => Array
+                                (
+                                    [address_line_1] => 21
+                                    [admin_area_2] => kathmandu
+                                    [admin_area_1] => BAG
+                                    [postal_code] => 2134
+                                    [country_code] => NP
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [payer] => Array
+        (
+            [name] => Array
+                (
+                    [given_name] => smriti
+                    [surname] => khadgi
+                )
+
+            [email_address] => kristi.buyer@test.com
+            [address] => Array
+                (
+                    [address_line_1] => 21
+                    [admin_area_2] => kathmandu
+                    [admin_area_1] => BAG
+                    [postal_code] => 2134
+                    [country_code] => NP
+                )
+
+        )
+
+    [links] => Array
+        (
+            [0] => Array
+                (
+                    [href] => https://api.sandbox.paypal.com/v2/checkout/orders/3BG39164HB1476037
+                    [rel] => self
+                    [method] => GET
+                )
+
+            [1] => Array
+                (
+                    [href] => https://www.sandbox.paypal.com/checkoutnow?token=3BG39164HB1476037
+                    [rel] => payer-action
+                    [method] => GET
+                )
+
+        )
+
+)
+
+2025-08-19T06:23:36+00:00 INFO Shipping updated for PayPal order 3BG39164HB1476037. Patches: Array
+(
+    [0] => Array
+        (
+            [op] => replace
+            [path] => /purchase_units/@reference_id=='default'
+            [value] => Array
+                (
+                    [amount] => Array
+                        (
+                            [value] => 2712.00
+                            [currency_code] => USD
+                            [breakdown] => Array
+                                (
+                                    [item_total] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 2400.00
+                                        )
+
+                                    [shipping] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                    [tax_total] => Array
+                                        (
+                                            [value] => 312.00
+                                            [currency_code] => USD
+                                        )
+
+                                    [discount] => Array
+                                        (
+                                            [value] => 0.00
+                                            [currency_code] => USD
+                                        )
+
+                                    [handling] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 0.00
+                                        )
+
+                                )
+
+                        )
+
+                    [items] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [name] => Premium Mattress – Ultimate Sleep Experience
+                                    [quantity] => 2
+                                    [unit_amount] => Array
+                                        (
+                                            [currency_code] => USD
+                                            [value] => 1200.00
+                                        )
+
+                                    [sku] => 72
+                                    [description] => Product ID: 72
+                                )
+
+                        )
+
+                    [shipping] => Array
+                        (
+                            [options] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [id] => 0:free_shipping:1
+                                            [label] => Free shipping
+                                            [type] => SHIPPING
+                                            [selected] => 1
+                                            [amount] => Array
+                                                (
+                                                    [value] => 0.00
+                                                    [currency_code] => USD
+                                                )
+
+                                        )
+
+                                )
+
+                        )
+
+                    [reference_id] => default
+                    [payee] => Array
+                        (
+                            [email_address] => asmita.merchant@test.com
+                            [merchant_id] => 5CE5EDJZV6GC6
+                            [display_data] => Array
+                                (
+                                    [brand_name] => EmbroideryCreation
+                                )
+
+                        )
+
+                )
+
+        )
+
+)
+
+2025-08-19T06:23:51+00:00 INFO Capturing payment for PayPal order 3BG39164HB1476037 via PaymentPlugins\WooCommerce\PPCP\PaymentHandler::process_payment. Order ID: 1185

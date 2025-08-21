@@ -1,0 +1,223 @@
+2025-08-18T13:58:03+00:00 DEBUG #1036 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T13:58:03+00:00 DEBUG #1036 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Request failed. WP error message: cURL error 6: Could not resolve host: api.woocommerce.com
+
+2025-08-18T14:42:25+00:00 DEBUG #5012 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T14:42:25+00:00 DEBUG #5012 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Request failed. WP error message: cURL error 28: Resolving timed out after 10003 milliseconds
+
+2025-08-18T14:49:49+00:00 DEBUG #8539 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T14:49:49+00:00 DEBUG #8539 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Request failed. WP error message: cURL error 28: Operation timed out after 10013 milliseconds with 0 out of 0 bytes received
+
+2025-08-18T14:50:43+00:00 DEBUG #4609 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T14:50:43+00:00 DEBUG #4609 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T15:02:42+00:00 DEBUG #4891 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T15:02:42+00:00 DEBUG #4891 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T15:04:58+00:00 DEBUG #8431 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T15:04:58+00:00 DEBUG #8431 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T15:20:09+00:00 DEBUG #7490 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T15:20:09+00:00 DEBUG #7490 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T15:23:50+00:00 DEBUG #5205 - [New Request] POST /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/login_link
+2025-08-18T15:23:50+00:00 INFO #5205 - Generating onboarding URL for: production-advanced_vaulting-express_checkout-
+2025-08-18T15:23:55+00:00 DEBUG #5205 - POST https://api.woocommerce.com/integrations/ppc/v2/customer/partner-referrals
+Request Body: {"partner_config_override":{"return_url":"http:\/\/localhost:8081\/EmbroideryCreation\/wordpress\/wp-admin\/admin.php?page=wc-settings&tab=checkout&section=ppcp-gateway&ppcpToken=eyJrIjoicHJvZHVjdGlvbi1hZHZhbmNlZF92YXVsdGluZy1leHByZXNzX2NoZWNrb3V0LSIsInUiOjEsImgiOiJlODA2YzE5MDA0ZTRmZjg1MjU0YzdmMTI4MDdjNjc4ZSJ9","return_url_description":"Return to your shop.","show_add_credit_card":false},"products":["EXPRESS_CHECKOUT","ADVANCED_VAULTING"],"legal_consents":[{"type":"SHARE_DATA_CONSENT","granted":true}],"operations":[{"operation":"API_INTEGRATION","api_integration_preference":{"rest_api_integration":{"integration_method":"PAYPAL","integration_type":"FIRST_PARTY","first_party_details":{"features":["PAYMENT","REFUND","ADVANCED_TRANSACTIONS_SEARCH","TRACKING_SHIPMENT_READWRITE","BILLING_AGREEMENT"],"seller_nonce":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}}}}]}
+Response Debug ID: 6bbedb048a217
+Response: Array
+(
+    [code] => 201
+    [message] => Created
+)
+
+
+2025-08-18T16:21:00+00:00 DEBUG #5695 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T16:21:00+00:00 DEBUG #5695 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T16:21:05+00:00 DEBUG #4744 - [New Request] POST /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/login_link
+2025-08-18T16:21:05+00:00 DEBUG #4744 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2025-08-18T16:21:05+00:00 INFO #4744 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2025-08-18T16:22:35+00:00 DEBUG #8651 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T16:22:35+00:00 DEBUG #8651 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T16:22:39+00:00 DEBUG #1477 - [New Request] POST /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/login_link
+2025-08-18T16:22:39+00:00 DEBUG #1477 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2025-08-18T16:22:39+00:00 INFO #1477 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2025-08-18T16:25:18+00:00 DEBUG #7263 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T16:25:18+00:00 DEBUG #7263 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T16:25:28+00:00 DEBUG #2168 - [New Request] POST /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/login_link
+2025-08-18T16:25:28+00:00 DEBUG #2168 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2025-08-18T16:25:28+00:00 INFO #2168 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2025-08-18T16:25:28+00:00 DEBUG #9985 - [New Request] POST /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/login_link
+2025-08-18T16:25:28+00:00 DEBUG #9985 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2025-08-18T16:25:28+00:00 INFO #9985 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2025-08-18T16:28:26+00:00 DEBUG #7888 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T16:28:26+00:00 DEBUG #7888 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T16:28:29+00:00 DEBUG #1622 - [New Request] POST /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/login_link
+2025-08-18T16:28:29+00:00 DEBUG #1622 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2025-08-18T16:28:29+00:00 INFO #1622 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2025-08-18T16:34:29+00:00 DEBUG #1186 - [New Request] GET /EmbroideryCreation/wordpress/wp-admin/admin.php
+2025-08-18T16:34:29+00:00 DEBUG #1186 - Validating onboarding ppcpToken: ey...c4ZSJ9
+2025-08-18T16:34:29+00:00 INFO #1186 - Validated onboarding ppcpToken: ey...c4ZSJ9
+2025-08-18T16:34:29+00:00 INFO #1186 - Extracting connection data from request...
+2025-08-18T16:34:29+00:00 INFO #1186 - Found OAuth merchant data in request CONTEXT: {"merchant_id":"H8A92PJFACA3A","merchant_email":"asmitadahal676@gmail.com","seller_type":"business"}
+2025-08-18T16:34:29+00:00 INFO #1186 - Updating connection details CONTEXT: {"is_sandbox":false,"client_id":"","client_secret":"","merchant_id":"H8A92PJFACA3A","merchant_email":"asmitadahal676@gmail.com","merchant_country":"","seller_type":"business"}
+2025-08-18T16:34:49+00:00 DEBUG #7034 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T16:34:49+00:00 DEBUG #7034 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T16:34:54+00:00 DEBUG #5371 - [New Request] POST /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/login_link
+2025-08-18T16:34:55+00:00 INFO #5371 - Generating onboarding URL for: production-advanced_vaulting-express_checkout-
+2025-08-18T16:34:56+00:00 DEBUG #5371 - POST https://api.woocommerce.com/integrations/ppc/v2/customer/partner-referrals
+Request Body: {"partner_config_override":{"return_url":"http:\/\/localhost:8081\/EmbroideryCreation\/wordpress\/wp-admin\/admin.php?page=wc-settings&tab=checkout&section=ppcp-gateway&ppcpToken=eyJrIjoicHJvZHVjdGlvbi1hZHZhbmNlZF92YXVsdGluZy1leHByZXNzX2NoZWNrb3V0LSIsInUiOjEsImgiOiJiNjQ1MWQzMGIxNWFmMWYxNzg1ZTEzYmQwYzM5MjI2NSJ9","return_url_description":"Return to your shop.","show_add_credit_card":false},"products":["EXPRESS_CHECKOUT","ADVANCED_VAULTING"],"legal_consents":[{"type":"SHARE_DATA_CONSENT","granted":true}],"operations":[{"operation":"API_INTEGRATION","api_integration_preference":{"rest_api_integration":{"integration_method":"PAYPAL","integration_type":"FIRST_PARTY","first_party_details":{"features":["PAYMENT","REFUND","ADVANCED_TRANSACTIONS_SEARCH","TRACKING_SHIPMENT_READWRITE","BILLING_AGREEMENT"],"seller_nonce":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}}}}]}
+Response Debug ID: adf9adecda094
+Response: Array
+(
+    [code] => 201
+    [message] => Created
+)
+
+
+2025-08-18T17:02:43+00:00 DEBUG #1649 - [New Request] GET /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/webhooks
+2025-08-18T17:02:43+00:00 DEBUG #1649 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T17:02:52+00:00 DEBUG #5856 - [New Request] POST /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/login_link
+2025-08-18T17:02:52+00:00 DEBUG #5856 - Loaded onboarding URL from cache: production-advanced_vaulting-express_checkout-
+2025-08-18T17:02:52+00:00 INFO #5856 - Using cached onboarding URL for: production-advanced_vaulting-express_checkout-
+2025-08-18T17:07:10+00:00 DEBUG #8818 - [New Request] POST /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2025-08-18T17:07:10+00:00 INFO #8818 - Attempting OAuth login to PayPal... CONTEXT: {"sandbox":false,"shared_id":"BAAwuNVNFOZ3Z3NldBx4DxhWf5ImX7sEk16w44FaDcAtJPHNWtkx_fLnDyLf2607F9DVhYZ_77F8NyLmQ0"}
+2025-08-18T17:07:10+00:00 DEBUG #3010 - [New Request] POST /EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2025-08-18T17:07:10+00:00 INFO #3010 - Attempting OAuth login to PayPal... CONTEXT: {"sandbox":false,"shared_id":"BAAwuNVNFOZ3Z3NldBx4DxhWf5ImX7sEk16w44FaDcAtJPHNWtkx_fLnDyLf2607F9DVhYZ_77F8NyLmQ0"}
+2025-08-18T17:07:10+00:00 DEBUG #8818 - POST https://api-m.paypal.com/v1/oauth2/token/
+Response Debug ID: 9e8e8df3b2351
+Response: Array
+(
+    [code] => 400
+    [message] => Bad Request
+)
+
+Response Body: {"error":"invalid_grant","error_description":"Authorization code not found in cache"}
+
+2025-08-18T17:07:10+00:00 WARNING #8818 - No token found. CONTEXT: {"args":{"method":"POST","headers":{"Authorization":"Basic QkFBd3VOVk5GT1ozWjNObGRCeDREeGhXZjVJbVg3c0VrMTZ3NDRGYURjQXRKUEhOV3RreF9mTG5EeUxmMjYwN0Y5RFZoWVpfNzdGOE55TG1RMDo="},"body":{"grant_type":"authorization_code","code":"C21AANjA3LQtjRdOp0cYr42erEDs8BeccUsqZSUzkIvcz1E_dnffkhVMYCrGsMrzaRBQoTyPtcYIGGp644DdcGJ-jUJu6wBjA","code_verifier":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}},"response":{"headers":{},"body":"{"error":"invalid_grant","error_description":"Authorization code not found in cache"}","response":{"code":400,"message":"Bad Request"},"cookies":[{"name":"l7_az","value":"ccg01.phx","expires":1755538629,"path":"/","domain":"paypal.com","port":null,"host_only":false}],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2025-08-18T17:07:11+00:00 DEBUG #3010 - POST https://api-m.paypal.com/v1/oauth2/token/
+Response Debug ID: f32200240e99d
+Response: Array
+(
+    [code] => 200
+    [message] => OK
+)
+
+
+2025-08-18T17:07:11+00:00 DEBUG #3010 - GET https://api-m.paypal.com/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/credentials/
+Response Debug ID: 75e5f252ae2b8
+Response: Array
+(
+    [code] => 200
+    [message] => OK
+)
+
+
+2025-08-18T17:07:11+00:00 INFO #3010 - Updating connection details CONTEXT: {"is_sandbox":false,"client_id":"BAAwuNVNFOZ3Z3NldBx4DxhWf5ImX7sEk16w44FaDcAtJPHNWtkx_fLnDyLf2607F9DVhYZ_77F8NyLmQ0","client_secret":"EIvaGFU8SAGAiKDcg4o00amGBc8iQngZ62M-qlpltZ3EAkWpx_HtfRTG4ihxdXwURjG7lAptr8xcLbfQ","merchant_id":"5SHAGPGQ5YWSU","merchant_email":"asmitadahal676@gmail.com","merchant_country":"","seller_type":"business"}
+2025-08-18T17:07:11+00:00 INFO #3010 - Merchant successfully connected to PayPal
+2025-08-18T17:07:11+00:00 INFO #3010 - Calling internal REST endpoint [http://localhost:8081/EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/common/seller-account]
+2025-08-18T17:07:16+00:00 DEBUG #3010 - Finished internal REST call [http://localhost:8081/EmbroideryCreation/wordpress/wp-json/wc/v3/wc_paypal/common/seller-account]
+2025-08-18T17:07:16+00:00 ERROR #3010 - Internal REST error CONTEXT: {"response":{"errors":{"http_request_failed":["cURL error 28: Operation timed out after 5005 milliseconds with 0 bytes received"]},"error_data":[]}}
+2025-08-18T17:07:16+00:00 WARNING #3010 - Failed to enrich merchant details: Internal REST error CONTEXT: {"reason":"Internal REST error","details":null}
+2025-08-18T17:07:16+00:00 INFO #3010 - Flushing API caches...
+2025-08-18T17:07:16+00:00 INFO #3010 - Merchant connected, complete onboarding and set defaults.
+2025-08-18T17:07:17+00:00 DEBUG #3010 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T17:07:17+00:00 ERROR #3010 - Failed to delete webhooks: [Error] Not Found
+2025-08-18T17:07:17+00:00 INFO #3010 - Webhooks deleted.
+2025-08-18T17:07:18+00:00 DEBUG #3010 - POST https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Request Body: {"url":"https:\/\/localhost:8081\/EmbroideryCreation\/wordpress\/wp-json\/paypal\/v1\/incoming","event_types":[{"name":"CHECKOUT.ORDER.APPROVED"},{"name":"CHECKOUT.ORDER.COMPLETED"},{"name":"CHECKOUT.PAYMENT-APPROVAL.REVERSED"},{"name":"PAYMENT.CAPTURE.REFUNDED"},{"name":"PAYMENT.AUTHORIZATION.VOIDED"},{"name":"PAYMENT.CAPTURE.REVERSED"},{"name":"PAYMENT.ORDER.CANCELLED"},{"name":"PAYMENT.CAPTURE.DENIED"},{"name":"PAYMENT.CAPTURE.COMPLETED"},{"name":"VAULT.PAYMENT-TOKEN.CREATED"},{"name":"VAULT.PAYMENT-TOKEN.DELETED"},{"name":"PAYMENT.CAPTURE.PENDING"},{"name":"PAYMENT.SALE.COMPLETED"},{"name":"PAYMENT.SALE.REFUNDED"},{"name":"BILLING.SUBSCRIPTION.CANCELLED"},{"name":"BILLING.PLAN.PRICING-CHANGE.ACTIVATED"},{"name":"CATALOG.PRODUCT.UPDATED"},{"name":"BILLING.PLAN.UPDATED"}]}
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-08-18T17:07:18+00:00 ERROR #3010 - Failed to subscribe webhooks: [Error] Not Found
